@@ -29,13 +29,13 @@
 ## پیش‌نمایش سامانه
 
 ### تحلیل ریشه‌ای خطا توسط ایجنت هوشمند
-![گزارش عیب‌یاب هوشمند PulseWatch](docs/images/ai-diagnosis.png)
+![گزارش عیب‌یاب هوشمند PulseWatch](ai-diagnosis.png)
 
 ### داشبورد پایش و وضعیت سرویس‌ها
-![داشبورد مدیریتی PulseWatch](docs/images/dashboard.png)
+![داشبورد مدیریتی PulseWatch](dashboard.png)
 
 ### هشدارهای آنی در پیام‌رسان بله
-![گزارش‌های پیام‌رسان بله](docs/images/bale-alert.png)
+![گزارش‌های پیام‌رسان بله](bale-alert.png)
 
 ---
 
