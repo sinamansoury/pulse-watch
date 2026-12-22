@@ -71,6 +71,22 @@
 
 ![گزارش‌های پیام‌رسان بله](docs/images/bale-alert.png)
 
+### صفحهٔ سلامت زندهٔ پلتفرم
+
+![گزارش‌های سلامت](docs/images/status.png)
+
+### مدیریت کانال‌های هشدار و وب‌هوک امضاشده
+
+<p align="center">
+  <img src="docs/images/alerts-webhook.png" alt="مدیریت کانال‌های هشدار و امضای HMAC وب‌هوک" width="850" />
+</p>
+
+### تنظیمات امنیتی و تأیید مالکیت حساب
+
+<p align="center">
+  <img src="docs/images/settings-security.png" alt="تنظیمات امنیتی و تأیید ایمیل و موبایل" width="850" />
+</p>
+
 ---
 
 ## مستندات تکمیلی
